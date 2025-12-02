@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>団体概要・お問い合わせ | 湘南ブライト・スポーツマネジメント</title>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#00203F',
+                            light: '#2c4c6b',
+                            dark: '#000018',
+                        },
+                        burgundy: {
+                            DEFAULT: '#800020',
+                            light: '#a03040',
+                            dark: '#600018',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#eacf68',
+                            dark: '#b08d26',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-navy text-white py-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold tracking-wider flex items-center">
+                SHONAN BRIGHT <span class="text-sm font-normal hidden md:inline md:ml-2">Sports Management</span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="service.html" class="hover:text-gold transition-colors">指導サービス</a>
+                <a href="shonan-bright.html" class="hover:text-gold transition-colors">運営モデル</a>
+                <a href="recruit.html" class="hover:text-gold transition-colors">指導者募集</a>
+                <a href="org.html" class="text-gold font-bold border-b-2 border-gold pb-1">団体概要</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                    <i data-lucide="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-navy-light">
+            <div class="px-4 py-2 space-y-2">
+                <a href="service.html" class="block py-2 hover:text-gold">指導サービス</a>
+                <a href="shonan-bright.html" class="block py-2 hover:text-gold">運営モデル</a>
+                <a href="recruit.html" class="block py-2 hover:text-gold">指導者募集</a>
+                <a href="org.html" class="block py-2 hover:text-gold">団体概要</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl md:text-4xl font-bold text-navy mb-8 text-center">団体概要・お問い合わせ</h1>
+
+            <!-- Mission, Vision, Values -->
+            <section class="mb-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-navy mb-4">Mission / Vision / Values</h2>
+                    <p class="text-gray-500">私たちの目指すもの</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-navy text-center">
+                        <h3 class="text-xl font-bold text-navy mb-4">Mission</h3>
+                        <p class="font-bold text-gray-800 mb-4">「スポーツの力で、<br>子供たちの未来を照らす」</p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            スポーツを通じて得られる経験や感動は、子供たちの人生を豊かにする財産です。私たちは、すべての子供たちが質の高い指導を受けられる環境を作ります。
+                        </p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-burgundy text-center">
+                        <h3 class="text-xl font-bold text-burgundy mb-4">Vision</h3>
+                        <p class="font-bold text-gray-800 mb-4">「持続可能な<br>部活動・クラブ運営モデルの確立」</p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            教員の負担軽減と指導の質向上を両立し、地域全体で子供たちを育てる新しいスポーツ環境のスタンダードを構築します。
+                        </p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-gold text-center">
+                        <h3 class="text-xl font-bold text-gold-dark mb-4">Values</h3>
+                        <p class="font-bold text-gray-800 mb-4">「Player First<br>常に選手主役で考える」</p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            大人の都合ではなく、子供たちの成長と安全を最優先に考えます。また、指導者自身も学び続け、プロフェッショナルとしての誇りを持ちます。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <!-- Organization Info -->
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-4 border-gray-100">団体概要</h2>
+
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-sm text-gray-500 font-bold mb-1">団体名</h3>
+                            <p class="text-lg font-bold text-gray-900">湘南ブライト・スポーツマネジメント</p>
+                            <p class="text-sm text-burgundy mt-1">※現在、法人化準備中です</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-sm text-gray-500 font-bold mb-1">事業内容</h3>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>バレーボール指導者の派遣</li>
+                                <li>スポーツクラブの運営・管理</li>
+                                <li>スポーツイベントの企画・運営</li>
+                                <li>指導者育成・研修事業</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3 class="text-sm text-gray-500 font-bold mb-1">活動エリア</h3>
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="h-5 w-5 text-burgundy mr-2 mt-0.5"></i>
+                                <p class="text-gray-700">藤沢市・湘南エリアを中心とした神奈川県内</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-100">
+                            <p class="text-sm text-gray-500">
+                                当団体は、地域スポーツクラブ「湘南Bright」の運営メンバーを中心に設立されました。
+                                現場での実践的な指導ノウハウを活かし、学校部活動の地域移行や、
+                                地域のスポーツ環境向上に貢献してまいります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Representative Profile -->
+                <div class="bg-white p-8 rounded-xl shadow-sm">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-4 border-gray-100">代表プロフィール</h2>
+                    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                        <div class="w-24 h-24 bg-gray-200 rounded-full flex-shrink-0 overflow-hidden">
+                            <img src="images/osawa.jpg" alt="大澤 圭一" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-800">大澤 圭一 <span
+                                    class="text-sm font-normal text-gray-500 ml-2">Keiichi Osawa</span></h3>
+                            <p class="text-sm text-burgundy font-bold mb-2">代表理事 / 指導責任者</p>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                                鎌倉学園高校、法政大学出身。<br>
+                                春高バレー、インターハイ出場経験を持つ。<br>
+                                卒業後は民間企業を経て、2024年に湘南ブライト・スポーツマネジメントを設立。<br>
+                                「子供たちの未来を照らす」を理念に、部活動の地域移行支援に取り組む。
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-gray-100 text-gray-600 text-xs px-2 py-1 rounded">JVA公認指導員</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-xl shadow-sm md:col-span-2">
+                    <h2 class="text-2xl font-bold mb-6 border-b pb-4 border-gray-100">お問い合わせ</h2>
+                    <p class="text-gray-600 mb-6 text-sm">
+                        指導者の派遣依頼、採用へのエントリー、その他ご質問など、お気軽にお問い合わせください。
+                    </p>
+
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label htmlFor="name" class="block text-sm font-bold text-gray-700 mb-1">お名前 <span
+                                        class="text-red-500">*</span></label>
+                                <input type="text" id="name"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all"
+                                    placeholder="湘南 太郎" required />
+                            </div>
+
+                            <div>
+                                <label htmlFor="email" class="block text-sm font-bold text-gray-700 mb-1">メールアドレス <span
+                                        class="text-red-500">*</span></label>
+                                <input type="email" id="email"
+                                    class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all"
+                                    placeholder="info@example.com" required />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label htmlFor="subject" class="block text-sm font-bold text-gray-700 mb-1">件名</label>
+                            <select id="subject"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all">
+                                <option value="">選択してください</option>
+                                <option value="dispatch">指導者派遣について</option>
+                                <option value="recruit">指導者応募について</option>
+                                <option value="other">その他のお問い合わせ</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label htmlFor="message" class="block text-sm font-bold text-gray-700 mb-1">お問い合わせ内容 <span
+                                    class="text-red-500">*</span></label>
+                            <textarea id="message" rows="5"
+                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all"
+                                placeholder="ご質問内容をご記入ください" required></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-navy text-white font-bold py-3 px-4 rounded-lg hover:bg-navy-dark transition-colors shadow-md mt-2">
+                            送信する
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 text-center md:text-left">
+                    <h2 class="text-lg font-bold text-white">湘南ブライト・スポーツマネジメント</h2>
+                    <p class="text-sm mt-1">※現在、法人化準備中です</p>
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="org.html" class="hover:text-white">お問い合わせ</a>
+                    <a href="#" class="hover:text-white">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-xs text-gray-500">
+                &copy; 2024 Shonan Bright Sports Management. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

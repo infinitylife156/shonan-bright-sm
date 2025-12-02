@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>指導者募集 | 湘南ブライト・スポーツマネジメント</title>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#00203F',
+                            light: '#2c4c6b',
+                            dark: '#000018',
+                        },
+                        burgundy: {
+                            DEFAULT: '#800020',
+                            light: '#a03040',
+                            dark: '#600018',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#eacf68',
+                            dark: '#b08d26',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-navy text-white py-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold tracking-wider flex items-center">
+                SHONAN BRIGHT <span class="text-sm font-normal hidden md:inline md:ml-2">Sports Management</span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="service.html" class="hover:text-gold transition-colors">指導サービス</a>
+                <a href="shonan-bright.html" class="hover:text-gold transition-colors">運営モデル</a>
+                <a href="recruit.html" class="text-gold font-bold border-b-2 border-gold pb-1">指導者募集</a>
+                <a href="org.html" class="hover:text-gold transition-colors">団体概要</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                    <i data-lucide="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-navy-light">
+            <div class="px-4 py-2 space-y-2">
+                <a href="service.html" class="block py-2 hover:text-gold">指導サービス</a>
+                <a href="shonan-bright.html" class="block py-2 hover:text-gold">運営モデル</a>
+                <a href="recruit.html" class="block py-2 hover:text-gold">指導者募集</a>
+                <a href="org.html" class="block py-2 hover:text-gold">団体概要</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow py-12">
+        <div class="container mx-auto px-4">
+            <div class="md:w-2/3">
+                <h2 class="text-2xl md:text-3xl font-bold text-burgundy mb-6">「教える」喜びを、<br>もっと自由に、もっと深く。</h2>
+                <p class="text-gray-600 leading-relaxed mb-6">
+                    部活動の地域移行が進む中、スポーツ指導の現場は大きな転換期を迎えています。<br>
+                    しかし、変わらないものがあります。それは、子供たちの成長を間近で支える「指導者の情熱」です。
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    私たちは、指導者が安心して指導に専念できる環境を作り、
+                    その情熱を未来のアスリートたちに届ける架け橋となりたいと考えています。<br>
+                    あなたの経験とスキルを、湘南の子供たちのために活かしてみませんか？
+                </p>
+            </div>
+        </div>
+        </section>
+
+        <!-- Job Description & Requirements -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center text-navy mb-12">募集要項</h2>
+
+            <!-- Job Type 1: Technical Coach -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8 border-l-8 border-burgundy">
+                <div class="p-8">
+                    <div class="flex items-center mb-6">
+                        <i data-lucide="users" class="h-8 w-8 text-burgundy mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">バレーボール技術指導者</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-bold text-gray-700 mb-2 border-b border-gray-200 pb-1">業務内容</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                中学校部活動またはクラブチーム（小学生・中学生）への技術指導。<br>
+                                練習メニューの作成、大会引率、生徒のメンタルケアなど。
+                            </p>
+                            <h4 class="font-bold text-gray-700 mb-2 border-b border-gray-200 pb-1">応募資格</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                                <li>バレーボール競技経験者（高校・大学等）</li>
+                                <li>指導経験者優遇（未経験でも研修あり）</li>
+                                <li>JVA公認指導員資格保有者歓迎</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <table class="w-full text-sm">
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium w-24">雇用形態</th>
+                                    <td class="py-3 text-gray-800">業務委託 / アルバイト</td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium">報酬</th>
+                                    <td class="py-3 text-gray-800">
+                                        <span class="font-bold text-lg text-burgundy">時給 1,500円〜3,000円</span><br>
+                                        <span class="text-xs text-gray-500">※経験・資格・能力により優遇</span>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium">勤務地</th>
+                                    <td class="py-3 text-gray-800">藤沢市・大和市・横浜市内の体育館</td>
+                                </tr>
+                                <tr>
+                                    <th class="py-3 text-left text-gray-500 font-medium">勤務時間</th>
+                                    <td class="py-3 text-gray-800">平日夕方（16:00-19:00頃）<br>土日祝（3時間〜）<br><span
+                                            class="text-xs text-gray-500">※週1回から応相談</span></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job Type 2: Physical Trainer -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden mb-8 border-l-8 border-gold">
+                <div class="p-8">
+                    <div class="flex items-center mb-6">
+                        <i data-lucide="activity" class="h-8 w-8 text-gold-dark mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800">フィジカルトレーナー</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="font-bold text-gray-700 mb-2 border-b border-gray-200 pb-1">業務内容</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                成長期の子供たちに適したトレーニング指導。<br>
+                                ウォーミングアップ・クールダウンの管理、怪我予防の指導。
+                            </p>
+                            <h4 class="font-bold text-gray-700 mb-2 border-b border-gray-200 pb-1">応募資格</h4>
+                            <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+                                <li>トレーナー活動経験者</li>
+                                <li>理学療法士、柔道整復師、JSPO-AT等の有資格者優遇</li>
+                                <li>学生トレーナー可</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <table class="w-full text-sm">
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium w-24">雇用形態</th>
+                                    <td class="py-3 text-gray-800">業務委託 / アルバイト</td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium">報酬</th>
+                                    <td class="py-3 text-gray-800">
+                                        <span class="font-bold text-lg text-burgundy">時給 1,500円〜3,000円</span><br>
+                                        <span class="text-xs text-gray-500">※経験・資格・能力により優遇</span>
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-100">
+                                    <th class="py-3 text-left text-gray-500 font-medium">勤務地</th>
+                                    <td class="py-3 text-gray-800">藤沢市・大和市・横浜市内の体育館</td>
+                                </tr>
+                                <tr>
+                                    <th class="py-3 text-left text-gray-500 font-medium">勤務時間</th>
+                                    <td class="py-3 text-gray-800">スポット指導（1回2時間程度）<br><span
+                                            class="text-xs text-gray-500">※月1回から応相談</span></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selection Process -->
+        <section class="mb-20">
+            <h2 class="text-3xl font-bold text-center text-navy mb-12">選考フロー</h2>
+            <div class="grid md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                <!-- Step 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm text-center relative">
+                    <div
+                        class="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center font-bold mx-auto mb-4">
+                        1</div>
+                    <h3 class="font-bold text-gray-800 mb-2">エントリー</h3>
+                    <p class="text-xs text-gray-600">お問い合わせフォームより<br>ご応募ください。</p>
+                    <div class="hidden md:block absolute top-1/2 -right-6 transform -translate-y-1/2 text-gray-300">
+                        <i data-lucide="chevron-right" class="h-8 w-8"></i>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm text-center relative">
+                    <div
+                        class="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center font-bold mx-auto mb-4">
+                        2</div>
+                    <h3 class="font-bold text-gray-800 mb-2">面談</h3>
+                    <p class="text-xs text-gray-600">オンラインまたは対面にて、<br>経験や希望を伺います。</p>
+                    <div class="hidden md:block absolute top-1/2 -right-6 transform -translate-y-1/2 text-gray-300">
+                        <i data-lucide="chevron-right" class="h-8 w-8"></i>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm text-center relative">
+                    <div
+                        class="w-10 h-10 bg-navy text-white rounded-full flex items-center justify-center font-bold mx-auto mb-4">
+                        3</div>
+                    <h3 class="font-bold text-gray-800 mb-2">実技・見学</h3>
+                    <p class="text-xs text-gray-600">実際の練習に参加いただき、<br>指導の雰囲気を体験します。</p>
+                    <div class="hidden md:block absolute top-1/2 -right-6 transform -translate-y-1/2 text-gray-300">
+                        <i data-lucide="chevron-right" class="h-8 w-8"></i>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+                    <div
+                        class="w-10 h-10 bg-gold text-white rounded-full flex items-center justify-center font-bold mx-auto mb-4">
+                        4</div>
+                    <h3 class="font-bold text-gray-800 mb-2">採用・稼働</h3>
+                    <p class="text-xs text-gray-600">条件を決定し、<br>指導スタートとなります。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ for Applicants -->
+        <section class="mb-20">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-center text-navy mb-12">よくある質問</h2>
+                <div class="space-y-4">
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-2 flex items-center"><span
+                                class="text-burgundy mr-2">Q.</span> 副業として働けますか？</h3>
+                        <p class="text-gray-600 text-sm ml-6">はい、可能です。現在所属している指導者の多くが、会社員や教員として働きながら週末や平日夜間に活動しています。
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-2 flex items-center"><span
+                                class="text-burgundy mr-2">Q.</span> 大学生でも応募できますか？</h3>
+                        <p class="text-gray-600 text-sm ml-6">はい、大歓迎です。将来教員や指導者を目指す学生の方にとって、実践的な経験を積める良い機会となります。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-gray-800 mb-2 flex items-center"><span
+                                class="text-burgundy mr-2">Q.</span> ウェアなどの支給はありますか？</h3>
+                        <p class="text-gray-600 text-sm ml-6">はい、スタッフポロシャツやジャージを貸与いたします。指導時は統一されたウェアの着用をお願いしています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="text-center">
+            <a href="org.html"
+                class="inline-block bg-burgundy text-white font-bold py-4 px-12 rounded-full hover:bg-burgundy-light transition-colors shadow-lg text-lg">
+                応募・お問い合わせはこちら
+            </a>
+        </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h2 class="text-xl font-bold text-white mb-4">湘南ブライト・スポーツマネジメント</h2>
+                    <p class="text-sm text-gray-400 mb-4">
+                        部活動地域移行を支援する、バレーボール指導のプロフェッショナルチーム。<br>
+                        ※現在、法人化準備中です
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="facebook"
+                                class="h-5 w-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="twitter"
+                                class="h-5 w-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="instagram"
+                                class="h-5 w-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Menu</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-gold">トップページ</a></li>
+                        <li><a href="service.html" class="hover:text-gold">指導サービス</a></li>
+                        <li><a href="shonan-bright.html" class="hover:text-gold">運営モデル</a></li>
+                        <li><a href="recruit.html" class="hover:text-gold">指導者募集</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="org.html" class="hover:text-gold">お問い合わせ</a></li>
+                        <li><a href="#" class="hover:text-gold">プライバシーポリシー</a></li>
+                        <li><a href="#" class="hover:text-gold">特定商取引法に基づく表記</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-xs text-gray-500">
+                &copy; 2024 Shonan Bright Sports Management. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

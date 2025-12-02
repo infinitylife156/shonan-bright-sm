@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>指導内容・サービス | 湘南ブライト・スポーツマネジメント</title>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#00203F',
+                            light: '#2c4c6b',
+                            dark: '#000018',
+                        },
+                        burgundy: {
+                            DEFAULT: '#800020',
+                            light: '#a03040',
+                            dark: '#600018',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#eacf68',
+                            dark: '#b08d26',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-navy text-white py-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold tracking-wider flex items-center">
+                SHONAN BRIGHT <span class="text-sm font-normal hidden md:inline md:ml-2">Sports Management</span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="service.html" class="hover:text-gold transition-colors">指導サービス</a>
+                <a href="shonan-bright.html" class="hover:text-gold transition-colors">運営モデル</a>
+                <a href="recruit.html" class="hover:text-gold transition-colors">指導者募集</a>
+                <a href="org.html" class="hover:text-gold transition-colors">団体概要</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                    <i data-lucide="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-navy-light">
+            <div class="px-4 py-2 space-y-2">
+                <a href="service.html" class="block py-2 hover:text-gold">指導サービス</a>
+                <a href="shonan-bright.html" class="block py-2 hover:text-gold">運営モデル</a>
+                <a href="recruit.html" class="block py-2 hover:text-gold">指導者募集</a>
+                <a href="org.html" class="block py-2 hover:text-gold">団体概要</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+
+        <!-- Hero Section -->
+        <section class="bg-navy text-white py-16 md:py-24 relative overflow-hidden">
+            <div class="absolute inset-0 bg-black/20 z-0"></div>
+            <!-- Decorative circles -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-white/5 blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-gold/10 blur-3xl"></div>
+
+            <div class="container mx-auto px-4 relative z-10 text-center">
+                <h1 class="text-3xl md:text-5xl font-bold mb-6">指導サービス・内容</h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto text-gray-100 leading-relaxed">
+                    技術指導からチーム運営まで。<br class="md:hidden" />バレーボールの専門家が現場の課題を解決します。
+                </p>
+            </div>
+        </section>
+
+        <!-- 3 Pillars Section -->
+        <section class="py-20 container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-burgundy mb-4">3つの指導方針</h2>
+                <p class="text-gray-600">心技体のバランスを重視した、包括的なサポートを提供します。</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pillar 1: Technical -->
+                <div
+                    class="bg-white p-8 rounded-xl shadow-lg border-b-4 border-burgundy hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-burgundy/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-lucide="trophy" class="h-8 w-8 text-burgundy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">① 技術指導</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        JVA公認指導員や元Vリーガーによる専門指導。スパイク、サーブ、レシーブの基礎から、ポジション別（セッター・リベロ）の専門スキルまで指導します。
+                    </p>
+                </div>
+
+                <!-- Pillar 2: Safety -->
+                <div
+                    class="bg-white p-8 rounded-xl shadow-lg border-b-4 border-gold hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-gold/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-lucide="shield-check" class="h-8 w-8 text-gold-dark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">② 安全・身体管理</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        成長期の中学生に必要なトレーニングとケア。障害予防（怪我防止）を最優先し、救命講習を受けた指導者が安全管理を徹底します。
+                    </p>
+                </div>
+
+                <!-- Pillar 3: Team Building -->
+                <div
+                    class="bg-white p-8 rounded-xl shadow-lg border-b-4 border-burgundy hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-16 h-16 bg-burgundy/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <i data-lucide="users" class="h-8 w-8 text-burgundy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-4 text-gray-800">③ チームビルディング</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">
+                        生徒の主体性を引き出すボトムアップ理論等の導入。目標設定やメンタル面のサポート、練習メニューの作成支援も行います。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Comparison -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-burgundy mb-12 text-center">他社・従来との違い</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full bg-white shadow-lg rounded-lg overflow-hidden min-w-[600px]">
+                        <thead class="bg-navy text-white">
+                            <tr>
+                                <th class="py-4 px-6 text-left">比較項目</th>
+                                <th class="py-4 px-6 text-center bg-burgundy font-bold text-lg">湘南ブライト</th>
+                                <th class="py-4 px-6 text-center">一般的な派遣会社</th>
+                                <th class="py-4 px-6 text-center">顧問の先生のみ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-gray-800">指導者の質</td>
+                                <td class="py-4 px-6 text-center bg-burgundy/5 font-bold text-burgundy">
+                                    <div class="flex items-center justify-center">
+                                        <i data-lucide="check-circle" class="h-5 w-5 mr-2"></i>
+                                        専門家・有資格者のみ
+                                    </div>
+                                </td>
+                                <td class="py-4 px-6 text-center text-gray-600">学生バイト含む</td>
+                                <td class="py-4 px-6 text-center text-gray-600">経験に左右される</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-gray-800">安全管理</td>
+                                <td class="py-4 px-6 text-center bg-burgundy/5 font-bold text-burgundy">
+                                    <div class="flex items-center justify-center">
+                                        <i data-lucide="check-circle" class="h-5 w-5 mr-2"></i>
+                                        救命講習・保険完備
+                                    </div>
+                                </td>
+                                <td class="py-4 px-6 text-center text-gray-600">個人任せの場合あり</td>
+                                <td class="py-4 px-6 text-center text-gray-600">学校の規定に準拠</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-gray-800">チーム運営</td>
+                                <td class="py-4 px-6 text-center bg-burgundy/5 font-bold text-burgundy">
+                                    <div class="flex items-center justify-center">
+                                        <i data-lucide="check-circle" class="h-5 w-5 mr-2"></i>
+                                        事務代行・相談可
+                                    </div>
+                                </td>
+                                <td class="py-4 px-6 text-center text-gray-600">指導のみ</td>
+                                <td class="py-4 px-6 text-center text-gray-600">全負担がかかる</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 font-bold text-gray-800">コスト</td>
+                                <td class="py-4 px-6 text-center bg-burgundy/5 font-bold text-burgundy">
+                                    <div class="flex items-center justify-center">
+                                        <i data-lucide="check-circle" class="h-5 w-5 mr-2"></i>
+                                        柔軟なプラン提案
+                                    </div>
+                                </td>
+                                <td class="py-4 px-6 text-center text-gray-600">割高な場合が多い</td>
+                                <td class="py-4 px-6 text-center text-gray-600">手当のみ（低負担）</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Instruction Menu -->
+        <section class="py-20 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-burgundy mb-12 text-center">具体的な指導メニュー例</h2>
+
+                <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <!-- Attack -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-lg font-bold text-burgundy mb-4 flex items-center border-b pb-2">
+                            <i data-lucide="zap" class="h-5 w-5 mr-2"></i> 攻撃（アタック）
+                        </h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> スパイクフォームの修正・改善</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> 効果的な助走とジャンプ</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> ブロックアウト・コースの打ち分け</li>
+                        </ul>
+                    </div>
+
+                    <!-- Defense -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-lg font-bold text-burgundy mb-4 flex items-center border-b pb-2">
+                            <i data-lucide="shield" class="h-5 w-5 mr-2"></i> 守備（ディフェンス）
+                        </h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> レシーブの基本姿勢と位置取り</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> 強打レシーブ（ディグ）の反応</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> 安定したサーブカット（レセプション）</li>
+                        </ul>
+                    </div>
+
+                    <!-- Coordination -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-lg font-bold text-burgundy mb-4 flex items-center border-b pb-2">
+                            <i data-lucide="activity" class="h-5 w-5 mr-2"></i> 連携・戦術
+                        </h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> セッターとのコンビネーション</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> ブロックシステムとフロアディフェンス</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> チャンスボールからの攻撃展開</li>
+                        </ul>
+                    </div>
+
+                    <!-- Beginner -->
+                    <div class="bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="text-lg font-bold text-burgundy mb-4 flex items-center border-b pb-2">
+                            <i data-lucide="smile" class="h-5 w-5 mr-2"></i> 初心者・導入
+                        </h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> バレーボールのルール解説</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> ボールに慣れる・恐怖心の克服</li>
+                            <li class="flex items-center text-gray-700"><i data-lucide="check-circle"
+                                    class="h-4 w-4 text-gold mr-2"></i> 「できた！」を増やす楽しさの発見</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plan Examples -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-burgundy mb-12 text-center">導入プラン例</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Plan A -->
+                    <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+                        <h3 class="text-xl font-bold text-navy mb-2">スポット派遣プラン</h3>
+                        <p class="text-sm text-gray-500 mb-4">大会前や合宿時のみの集中指導</p>
+                        <div class="text-3xl font-bold text-gold mb-6">都度お見積り</div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 月1回〜不定期利用OK</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 練習試合の帯同も可能</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 専門技術のクリニック</li>
+                        </ul>
+                    </div>
+
+                    <!-- Plan B -->
+                    <div
+                        class="border-2 border-burgundy rounded-xl p-6 shadow-md relative transform md:-translate-y-4 bg-white">
+                        <div
+                            class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-burgundy text-white px-4 py-1 rounded-full text-sm font-bold">
+                            一番人気
+                        </div>
+                        <h3 class="text-xl font-bold text-navy mb-2">定期指導プラン</h3>
+                        <p class="text-sm text-gray-500 mb-4">週1〜2回の継続的な指導</p>
+                        <div class="text-3xl font-bold text-gold mb-6">月額固定 / 回数制</div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 基礎から応用まで計画的に指導</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 顧問の先生との連携強化</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 成長記録のフィードバック</li>
+                        </ul>
+                    </div>
+
+                    <!-- Plan C -->
+                    <div class="border border-gray-200 rounded-xl p-6 hover:shadow-lg transition-shadow">
+                        <h3 class="text-xl font-bold text-navy mb-2">チーム運営委託プラン</h3>
+                        <p class="text-sm text-gray-500 mb-4">部活動の運営を丸ごとサポート</p>
+                        <div class="text-3xl font-bold text-gold mb-6">応相談</div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 週3回以上の指導＋試合引率</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 保護者対応・事務連絡代行</li>
+                            <li class="flex items-center text-gray-700 text-sm"><i data-lucide="check"
+                                    class="h-4 w-4 text-burgundy mr-2"></i> 地域移行（クラブ化）支援</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flow Section -->
+        <section class="py-20 container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-burgundy mb-16 text-center">導入までの流れ</h2>
+
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical Line for Mobile -->
+                <div class="absolute left-8 top-0 bottom-0 w-1 bg-gray-200 md:hidden"></div>
+                <!-- Horizontal Line for Desktop -->
+                <div class="hidden md:block absolute top-12 left-0 right-0 h-1 bg-gray-200 -z-10"></div>
+
+                <div class="grid md:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative flex md:flex-col items-center md:text-center">
+                        <div
+                            class="w-16 h-16 bg-burgundy text-white rounded-full flex items-center justify-center text-xl font-bold z-10 flex-shrink-0 border-4 border-white shadow-sm">
+                            1</div>
+                        <div class="ml-6 md:ml-0 md:mt-6">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">お問い合わせ</h3>
+                            <p class="text-sm text-gray-600">フォームよりお気軽にご相談ください。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative flex md:flex-col items-center md:text-center">
+                        <div
+                            class="w-16 h-16 bg-burgundy text-white rounded-full flex items-center justify-center text-xl font-bold z-10 flex-shrink-0 border-4 border-white shadow-sm">
+                            2</div>
+                        <div class="ml-6 md:ml-0 md:mt-6">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">ヒアリング</h3>
+                            <p class="text-sm text-gray-600">現状の課題や目標、ご予算を確認します。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative flex md:flex-col items-center md:text-center">
+                        <div
+                            class="w-16 h-16 bg-burgundy text-white rounded-full flex items-center justify-center text-xl font-bold z-10 flex-shrink-0 border-4 border-white shadow-sm">
+                            3</div>
+                        <div class="ml-6 md:ml-0 md:mt-6">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">トライアル指導</h3>
+                            <p class="text-sm text-gray-600">1回〜数回のお試し派遣で相性を確認。</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative flex md:flex-col items-center md:text-center">
+                        <div
+                            class="w-16 h-16 bg-gold text-burgundy rounded-full flex items-center justify-center text-xl font-bold z-10 flex-shrink-0 border-4 border-white shadow-sm">
+                            4</div>
+                        <div class="ml-6 md:ml-0 md:mt-6">
+                            <h3 class="text-lg font-bold text-gray-800 mb-2">ご契約・開始</h3>
+                            <p class="text-sm text-gray-600">条件合意後、正式に定期指導スタート。</p>
+                        </div>
+                        </p>
+                        <a href="org.html"
+                            class="inline-flex items-center bg-white text-navy font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-colors shadow-lg border-2 border-white">
+                            お問い合わせ・ご相談はこちら
+                            <i data-lucide="arrow-right" class="ml-2 h-5 w-5"></i>
+                        </a>
+                    </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 text-center md:text-left">
+                    <h2 class="text-lg font-bold text-white">湘南ブライト・スポーツマネジメント</h2>
+                    <p class="text-sm mt-1">※現在、法人化準備中です</p>
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="org.html" class="hover:text-white">お問い合わせ</a>
+                    <a href="#" class="hover:text-white">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-xs text-gray-500">
+                &copy; 2024 Shonan Bright Sports Management. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

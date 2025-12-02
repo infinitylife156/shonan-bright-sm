@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運営モデル (湘南Bright) | 湘南ブライト・スポーツマネジメント</title>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#00203F',
+                            light: '#2c4c6b',
+                            dark: '#000018',
+                        },
+                        burgundy: {
+                            DEFAULT: '#800020',
+                            light: '#a03040',
+                            dark: '#600018',
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#eacf68',
+                            dark: '#b08d26',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-navy text-white py-4 shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold tracking-wider flex items-center">
+                SHONAN BRIGHT <span class="text-sm font-normal hidden md:inline md:ml-2">Sports Management</span>
+            </a>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="service.html" class="hover:text-gold transition-colors">指導サービス</a>
+                <a href="shonan-bright.html" class="text-gold font-bold border-b-2 border-gold pb-1">運営モデル</a>
+                <a href="recruit.html" class="hover:text-gold transition-colors">指導者募集</a>
+                <a href="org.html" class="hover:text-gold transition-colors">団体概要</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-white focus:outline-none">
+                    <i data-lucide="menu" class="h-6 w-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-navy-light">
+            <div class="px-4 py-2 space-y-2">
+                <a href="service.html" class="block py-2 hover:text-gold">指導サービス</a>
+                <a href="shonan-bright.html" class="block py-2 hover:text-gold">運営モデル</a>
+                <a href="recruit.html" class="block py-2 hover:text-gold">指導者募集</a>
+                <a href="org.html" class="block py-2 hover:text-gold">団体概要</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+
+        <!-- Hero Section -->
+        <section class="bg-navy text-white py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-3xl md:text-5xl font-bold mb-4">運営モデル紹介</h1>
+                <p class="text-lg opacity-90">私たちが運営する「湘南Bright」での実践と実績</p>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-8">現場を知るからこそ、<br>できる提案があります。</h2>
+                    <p class="text-gray-600 leading-relaxed text-lg mb-12">
+                        私たちは単なる人材派遣会社ではありません。<br>
+                        自らクラブチームを立ち上げ、運営し、子供たちと向き合ってきた経験があります。<br>
+                        その中で培った「技術指導のノウハウ」や「安全管理の仕組み」を、<br>
+                        学校現場や地域の皆様に還元したいと考えています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clubs Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">直営クラブチーム</h2>
+
+                <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+
+                    <!-- YVC (Middle School) -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 flex flex-col">
+                        <div class="bg-burgundy text-white p-6 text-center">
+                            <h3 class="text-2xl font-bold">湘南Bright YVC</h3>
+                            <p class="text-sm opacity-90 mt-1">中学生男女バレーボールクラブ</p>
+                        </div>
+                        <div class="p-8 flex-grow">
+                            <div class="mb-6">
+                                <span
+                                    class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-bold">対象：中学生男女</span>
+                                <span
+                                    class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-bold ml-2">活動拠点：藤沢市</span>
+                            </div>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                「高校バレーで活躍できる選手の育成」を目標に、専門的な技術指導を行っています。
+                                初心者から経験者まで、一人ひとりのレベルに合わせた指導で着実な成長をサポートします。
+                            </p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle" class="h-5 w-5 text-gold flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">JVA公認指導員・元Vリーガーによる指導</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle" class="h-5 w-5 text-gold flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">高校進学を見据えたフィジカルトレーニング</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle" class="h-5 w-5 text-gold flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">人間性を育むチームビルディング</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-8 pt-0 mt-auto text-center">
+                            <a href="https://www.shonan-bright.com/" target="_blank"
+                                class="inline-flex items-center justify-center w-full bg-burgundy text-white font-bold py-4 rounded-lg hover:bg-burgundy-light transition-colors">
+                                公式サイトを見る
+                                <i data-lucide="external-link" class="ml-2 h-5 w-5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- JVC (Elementary School) -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 flex flex-col">
+                        <div class="bg-gold text-burgundy p-6 text-center">
+                            <h3 class="text-2xl font-bold">湘南Bright JVC</h3>
+                            <p class="text-sm font-bold mt-1">小学生バレーボールクラブ</p>
+                        </div>
+                        <div class="p-8 flex-grow">
+                            <div class="mb-6">
+                                <span
+                                    class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-bold">対象：小学生男女</span>
+                                <span
+                                    class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm font-bold ml-2">活動拠点：藤沢・大和・横浜</span>
+                            </div>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                「バレーボールを楽しむ」ことを第一に、運動能力の向上とチームワークを学びます。
+                                保護者の当番負担をなくし、誰もが気軽に参加できるクラブ運営を行っています。
+                            </p>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle"
+                                        class="h-5 w-5 text-burgundy flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">保護者の当番・役員なし</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle"
+                                        class="h-5 w-5 text-burgundy flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">初心者大歓迎・基礎から丁寧に指導</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i data-lucide="check-circle"
+                                        class="h-5 w-5 text-burgundy flex-shrink-0 mt-1 mr-2"></i>
+                                    <span class="text-gray-700">マルチスポーツを取り入れた運動指導</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-8 pt-0 mt-auto text-center">
+                            <a href="https://www.sfvc2024.com/" target="_blank"
+                                class="inline-flex items-center justify-center w-full bg-gold text-burgundy font-bold py-4 rounded-lg hover:bg-yellow-400 transition-colors">
+                                公式サイトを見る
+                                <i data-lucide="external-link" class="ml-2 h-5 w-5"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Activity Schedule -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">活動スケジュール例</h2>
+                <div class="overflow-x-auto">
+                    <table
+                        class="w-full bg-white shadow-lg rounded-lg overflow-hidden min-w-[600px] text-sm md:text-base">
+                        <thead class="bg-navy text-white">
+                            <tr>
+                                <th class="py-3 px-4 text-center">曜日</th>
+                                <th class="py-3 px-4 text-center bg-burgundy">YVC (中学生)</th>
+                                <th class="py-3 px-4 text-center bg-gold text-burgundy">JVC (小学生)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">月</td>
+                                <td class="py-3 px-4 text-center">OFF</td>
+                                <td class="py-3 px-4 text-center">OFF</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">火</td>
+                                <td class="py-3 px-4 text-center">19:00 - 21:00 (横浜市瀬谷区・泉区内体育館)</td>
+                                <td class="py-3 px-4 text-center">17:00 - 19:00 (藤沢市立長後小学校・富士見台小学校)</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">水</td>
+                                <td class="py-3 px-4 text-center">自主トレーニング推奨日</td>
+                                <td class="py-3 px-4 text-center">OFF</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">木</td>
+                                <td class="py-3 px-4 text-center">19:00 - 21:00 (横浜市瀬谷区・泉区内体育館)</td>
+                                <td class="py-3 px-4 text-center">17:00 - 19:00 (藤沢市立長後小学校・富士見台小学校)</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">金</td>
+                                <td class="py-3 px-4 text-center">OFF</td>
+                                <td class="py-3 px-4 text-center">OFF</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 text-center font-bold bg-gray-50">土・日</td>
+                                <td class="py-3 px-4 text-center">練習試合 or 大会 or 練習<br><span
+                                        class="text-xs">(藤沢市立長後小学校・富士見台小学校)</span></td>
+                                <td class="py-3 px-4 text-center">練習試合 or 大会 or 練習<br><span
+                                        class="text-xs">(藤沢市立長後小学校・富士見台小学校)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-center text-gray-500 mt-4 text-sm">※会場は確保状況により変動します。</p>
+            </div>
+        </section>
+
+        <!-- Parent & Player Voices -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">保護者・選手の声</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Voice 1 -->
+                    <div class="bg-gray-50 p-6 rounded-xl relative">
+                        <i data-lucide="message-circle" class="absolute top-4 right-4 h-8 w-8 text-gray-200"></i>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            「部活の時間が減り、もっとバレーがしたいと言っていた息子が、YVCに入ってから毎日生き生きとしています。他校の友達もできて刺激を受けているようです。」
+                        </p>
+                        <div class="font-bold text-gray-800 text-sm text-right">- 中2男子 保護者</div>
+                    </div>
+                    <!-- Voice 2 -->
+                    <div class="bg-gray-50 p-6 rounded-xl relative">
+                        <i data-lucide="message-circle" class="absolute top-4 right-4 h-8 w-8 text-gray-200"></i>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            「コーチがすごく優しくて、バレーが大好きになりました。サーブが入るようになって嬉しいです！」
+                        </p>
+                        <div class="font-bold text-gray-800 text-sm text-right">- 小4女子 選手</div>
+                    </div>
+                    <!-- Voice 3 -->
+                    <div class="bg-gray-50 p-6 rounded-xl relative">
+                        <i data-lucide="message-circle" class="absolute top-4 right-4 h-8 w-8 text-gray-200"></i>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            「当番がないのが本当に助かります。共働きで送迎しかできませんが、安心して預けられます。」
+                        </p>
+                        <div class="font-bold text-gray-800 text-sm text-right">- 小3男子 保護者</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">ギャラリー</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        練習風景1</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        練習風景2</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        大会の様子1</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        大会の様子2</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        合宿1</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        合宿2</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        イベント1</div>
+                    <div
+                        class="aspect-video bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center text-gray-400 font-bold">
+                        イベント2</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-24 bg-navy text-white text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-6">私たちのノウハウを、<br class="md:hidden">あなたのチームへ。</h2>
+                <p class="mb-10 text-lg opacity-90">
+                    クラブ運営で培った経験を活かし、<br>
+                    部活動の課題解決をサポートします。
+                </p>
+                <a href="org.html"
+                    class="inline-block bg-white text-navy font-bold py-4 px-10 rounded-full hover:bg-gray-100 transition-colors shadow-lg border-2 border-white">
+                    お問い合わせはこちら
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h2 class="text-xl font-bold text-white mb-4">湘南ブライト・スポーツマネジメント</h2>
+                    <p class="text-sm text-gray-400 mb-4">
+                        部活動地域移行を支援する、バレーボール指導のプロフェッショナルチーム。<br>
+                        ※現在、法人化準備中です
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="facebook"
+                                class="h-5 w-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="twitter"
+                                class="h-5 w-5"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i data-lucide="instagram"
+                                class="h-5 w-5"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Menu</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-gold">トップページ</a></li>
+                        <li><a href="service.html" class="hover:text-gold">指導サービス</a></li>
+                        <li><a href="shonan-bright.html" class="hover:text-gold">運営モデル</a></li>
+                        <li><a href="recruit.html" class="hover:text-gold">指導者募集</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="org.html" class="hover:text-gold">お問い合わせ</a></li>
+                        <li><a href="#" class="hover:text-gold">プライバシーポリシー</a></li>
+                        <li><a href="#" class="hover:text-gold">特定商取引法に基づく表記</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-xs text-gray-500">
+                &copy; 2024 Shonan Bright Sports Management. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
